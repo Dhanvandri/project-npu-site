@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPU AI Agent</title>
+    <meta name="description" content="NPU AI Agent is a fully local, privacy-first AI agent that runs exclusively on Intel Core Ultra NPU via OpenVINO GenAI. No cloud. No GPU.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="tsparticles" aria-hidden="true"></div>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    ⚡ Intel Core Ultra · NPU-Exclusive · 100% Local
+                </div>
+                <h1>The AI Agent That Lives On Your Chip</h1>
+                <p>Full agentic intelligence — tool use, memory, streaming — running entirely on your Intel NPU. No cloud. No GPU. No compromise.</p>
+                <div class="hero-actions">
+                    <a href="https://github.com/Dhanvandri/project-npu" class="btn btn-primary">View on GitHub</a>
+                    <a href="#architecture" class="btn btn-outline">See Architecture</a>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Animated NPU chip illustration">
+                <div class="chip">
+                    <div class="chip-core">
+                        <span>NPU</span>
+                        <small>Intel Core Ultra</small>
+                    </div>
+                    <div class="chip-pin pin-1"></div>
+                    <div class="chip-pin pin-2"></div>
+                    <div class="chip-pin pin-3"></div>
+                    <div class="chip-pin pin-4"></div>
+                    <div class="chip-pin pin-5"></div>
+                    <div class="chip-pin pin-6"></div>
+                    <div class="chip-pin pin-7"></div>
+                    <div class="chip-pin pin-8"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-bar">
+            <div class="stat-item" data-target="1" data-suffix="">
+                <strong class="stat-number">0</strong>
+                <span>LLM Supported</span>
+            </div>
+            <div class="stat-item" data-target="100" data-suffix="%">
+                <strong class="stat-number">0</strong>
+                <span>Local & Private</span>
+            </div>
+            <div class="stat-item" data-target="0" data-suffix="">
+                <strong class="stat-number">0</strong>
+                <span>Cloud Dependencies</span>
+            </div>
+            <div class="stat-item" data-target="infinity">
+                <strong class="stat-number">∞</strong>
+                <span>Queries/Day</span>
+            </div>
+        </section>
+
+        <section class="section features" id="features">
+            <div class="section-heading">
+                <p class="eyebrow">Edge Intelligence</p>
+                <h2>Agentic AI, Built for the NPU</h2>
+                <p>Production-grade capabilities packaged for private, local execution.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="glass-card feature-card reveal">
+                    <div class="feature-icon">🧠</div>
+                    <h3>NPU-Exclusive Inference</h3>
+                    <p>Runs entirely on Intel's integrated Neural Processing Unit via OpenVINO GenAI. Zero GPU required.</p>
+                </article>
+
+                <article class="glass-card feature-card reveal">
+                    <div class="feature-icon">🔁</div>
+                    <h3>ReAct Agentic Loop</h3>
+                    <p>Think → Act → Observe → Respond. Full tool-calling with calculator, code execution, and web search.</p>
+                </article>
+
+                <article class="glass-card feature-card reveal">
+                    <div class="feature-icon">💾</div>
+                    <h3>Long-Term Vector Memory</h3>
+                    <p>ChromaDB-powered semantic memory. The agent remembers across sessions.</p>
+                </article>
+
+                <article class="glass-card feature-card reveal">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Enterprise Security</h3>
+                    <p>Prompt injection detection, jailbreak prevention, PII redaction, WAF rules, and security headers.</p>
+                </article>
+
+                <article class="glass-card feature-card reveal">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-Time Streaming</h3>
+                    <p>Sub-word SSE token streaming with full markdown rendering in the browser.</p>
+                </article>
+
+                <article class="glass-card feature-card reveal">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Public Access via Tunnel</h3>
+                    <p>Expose securely over the internet via Cloudflare Tunnel. No firewall ports opened.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section architecture" id="architecture">
+            <div class="section-heading">
+                <p class="eyebrow">Architecture</p>
+                <h2>From Secure Tunnel to Local NPU Inference</h2>
+                <p>Every request flows through hardened infrastructure before reaching the local OpenVINO engine.</p>
+            </div>
+
+            <div class="architecture-diagram reveal">
+                <div class="architecture-row">
+                    <div class="architecture-node tunnel reveal">
+                        <span class="node-icon">🌐</span>
+                        <strong>Internet</strong>
+                        <small>Public access</small>
+                    </div>
+                    <span class="flow-arrow reveal">→</span>
+                    <div class="architecture-node tunnel reveal">
+                        <span class="node-icon">🛡️</span>
+                        <strong>Cloudflare Tunnel</strong>
+                        <small>No open ports</small>
+                    </div>
+                </div>
+
+                <div class="architecture-row">
+                    <div class="architecture-node proxy reveal">
+                        <span class="node-icon">🛡️</span>
+                        <strong>Nginx</strong>
+                        <small>WAF + SSL</small>
+                    </div>
+                    <span class="flow-arrow reveal">→</span>
+                    <div class="architecture-node app-stack reveal">
+                        <span class="node-icon">⚛️</span>
+                        <strong>Next.js Frontend</strong>
+                        <small>Markdown UI + SSE</small>
+                    </div>
+                    <div class="architecture-node app-stack reveal">
+                        <span class="node-icon">⚙️</span>
+                        <strong>FastAPI Backend</strong>
+                        <small>Agent orchestration</small>
+                    </div>
+                </div>
+
+                <div class="architecture-row">
+                    <div class="architecture-node engine reveal">
+                        <span class="node-icon">🔬</span>
+                        <strong>OpenVINO Engine</strong>
+                        <small>INT4 NPU runtime</small>
+                    </div>
+                    <span class="flow-arrow reveal">→</span>
+                    <div class="architecture-node model reveal">
+                        <span class="node-icon">🦙</span>
+                        <strong>Llama 3.2 3B</strong>
+                        <small>Balanced &amp; Fast</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section models" id="models">
+            <div class="section-heading">
+                <p class="eyebrow">Models</p>
+                <h2>Llama 3.2 3B Instruct</h2>
+                <p>Optimized with NNCF INT4 quantization for efficient NPU execution.</p>
+            </div>
+
+            <div class="models-grid models-grid-single">
+                <article class="glass-card model-card model-cyan reveal">
+                    <div class="model-top">
+                        <div>
+                            <h3>Llama 3.2 3B Instruct</h3>
+                            <p>3.2B parameters</p>
+                        </div>
+                        <span class="pill">Balanced</span>
+                    </div>
+                    <div class="speed-meter">
+                        <span>Simulated token speed</span>
+                        <div class="meter-track"><i style="--fill: 85%"></i></div>
+                    </div>
+                    <div class="model-meta">
+                        <span>Q6_K quantized</span>
+                        <span>~60 tok/s</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section tech-stack" id="stack">
+            <div class="section-heading">
+                <p class="eyebrow">Tech Stack</p>
+                <h2>Built With</h2>
+                <p>A modern, secure, edge-native stack for local AI agents.</p>
+            </div>
+
+            <div class="tech-grid">
+                <span class="tech-pill reveal">OpenVINO GenAI</span>
+                <span class="tech-pill reveal">FastAPI</span>
+                <span class="tech-pill reveal">Next.js</span>
+                <span class="tech-pill reveal">ChromaDB</span>
+                <span class="tech-pill reveal">Redis</span>
+                <span class="tech-pill reveal">Nginx</span>
+                <span class="tech-pill reveal">Docker</span>
+                <span class="tech-pill reveal">Cloudflare</span>
+            </div>
+        </section>
+
+        <section class="section security" id="security">
+            <div class="section-heading">
+                <p class="eyebrow">Security</p>
+                <h2>Security-First By Design</h2>
+                <p>Guardrails protect both user input and model output.</p>
+            </div>
+
+            <div class="security-grid">
+                <article class="glass-card guard-card reveal">
+                    <h3>Input Guard</h3>
+                    <ul>
+                        <li><span>✅</span> Prompt injection detection</li>
+                        <li><span>✅</span> Jailbreak prevention</li>
+                        <li><span>✅</span> Token injection blocking</li>
+                        <li><span>✅</span> PII redaction</li>
+                    </ul>
+                </article>
+
+                <article class="glass-card guard-card reveal">
+                    <h3>Output Guard</h3>
+                    <ul>
+                        <li><span>✅</span> System prompt leak prevention</li>
+                        <li><span>✅</span> PII auto-redaction</li>
+                        <li><span>✅</span> Special token filtering</li>
+                        <li><span>✅</span> Length limiting</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="waf-row">
+                <span>WAF Protection</span>
+                <strong>SQL Injection</strong>
+                <strong>XSS</strong>
+                <strong>Path Traversal</strong>
+                <strong>Command Injection</strong>
+            </div>
+        </section>
+
+        <section class="section hardware" id="hardware">
+            <div class="section-heading">
+                <p class="eyebrow">Requirements</p>
+                <h2>Hardware Requirements</h2>
+                <p>Run locally on supported Intel Core Ultra systems.</p>
+            </div>
+
+            <div class="hardware-table reveal">
+                <div class="hardware-row header-row">
+                    <span>Component</span>
+                    <span>Requirement</span>
+                </div>
+                <div class="hardware-row">
+                    <span>Processor</span>
+                    <span>Intel Core Ultra, Meteor Lake or later</span>
+                </div>
+                <div class="hardware-row">
+                    <span>Memory</span>
+                    <span>16GB RAM minimum</span>
+                </div>
+                <div class="hardware-row">
+                    <span>Storage</span>
+                    <span>~3.5GB available storage</span>
+                </div>
+                <div class="hardware-row">
+                    <span>OS</span>
+                    <span>Linux or Windows 11</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section quickstart" id="quickstart">
+            <div class="section-heading">
+                <p class="eyebrow">Quick Start</p>
+                <h2>Start Local in Three Steps</h2>
+                <p>Convert models, launch the backend, then open the frontend.</p>
+            </div>
+
+            <div class="terminal-grid">
+                <article class="terminal-card reveal">
+                    <div class="terminal-top">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <small>convert-models.sh</small>
+                    </div>
+                    <pre><code># 1. Convert model to OpenVINO IR
+python inference/model_converter/convert_gguf_to_ov.py --model llama-3.2-3b</code></pre>
+                </article>
+
+                <article class="terminal-card reveal">
+                    <div class="terminal-top">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <small>backend</small>
+                    </div>
+                    <pre><code># 2. Start the backend
+python -m uvicorn backend.main:app --reload --port 8000</code></pre>
+                </article>
+
+                <article class="terminal-card reveal">
+                    <div class="terminal-top">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <small>frontend</small>
+                    </div>
+                    <pre><code># 3. Start the frontend
+cd frontend && npm run dev</code></pre>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 NPU AI Agent. All rights reserved.</p>
+        <p>100% local · Privacy-first · Intel Core Ultra NPU</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
